@@ -1,0 +1,67 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>sopify mart</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-dark">
+  <div class="container-fluid">
+    <h4 class="text-white">sopify mart</h4>
+    <p class="text-white m-0">🛒 Items: <span id="cartValue">0</span></p>
+  </div>
+</nav>
+
+<div class="container mt-4">
+
+  <!-- Controls -->
+  <div class="row g-2 mb-3">
+    <div class="col-md-4">
+      <input type="text" id="searchBox" class="form-control" placeholder="Search by product name">
+    </div>
+
+    <div class="col-md-4">
+      <select id="catDropdown" class="form-select">
+        <option value="all">Select Category</option>
+      </select>
+    </div>
+
+    <div class="col-md-4">
+      <select id="priceSort" class="form-select">
+        <option value="">Sort Price</option>
+        <option value="asc">Low → High</option>
+        <option value="desc">High → Low</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Loader -->
+  <div id="loadingText" class="text-center">Fetching products</div>
+
+  <!-- Product Area -->
+  <div class="row" id="itemsArea"></div>
+
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="infoModal">
+  <div class="modal-dialog">
+    <div class="modal-content p-3">
+      <h5 id="pTitle"></h5>
+      <img id="pImg" class="img-fluid mb-2">
+      <p id="pDesc"></p>
+      <p><b>Price:</b> $<span id="pPrice"></span></p>
+      <p><b>Rating:</b> <span id="pRate"></span></p>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

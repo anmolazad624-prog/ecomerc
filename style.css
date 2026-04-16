@@ -1,0 +1,24 @@
+ body {
+  background-color: #f8f9fa;
+}
+
+.card {
+  transition: 0.3s;
+  background-color: rgb(215, 219, 245);
+}
+
+.card:hover {
+  transform: scale(1.03) ;
+  text-shadow: 0char 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  height: 180px;
+  object-fit: contain; 
+  background-color: rgb(48, 44, 48);
+}
+
+#loadingText {
+  font-weight: 600;
+  color: gray;
+}
